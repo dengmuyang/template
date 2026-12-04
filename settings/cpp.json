@@ -28,7 +28,6 @@
       "    return 0;",
       "}" 
     ]
-	// }	
   },
   "qpow":{
   "prefix":["!qpow","@qpow"],
