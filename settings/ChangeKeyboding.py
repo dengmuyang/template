@@ -11,7 +11,6 @@ shutil.copy(path, path + ".bak")
 
 # 你要的完整快捷键列表 —— 直接覆盖
 bindings = [
-    [
   {
     "key": "alt+t",
     "command": "runCommands",
@@ -83,7 +82,6 @@ bindings = [
     "key": "ctrl+shift+alt+g p",
     "command": "luogu.problemList"
   },
-]
 ]
 
 with open(path, "w", encoding="utf-8") as f:
