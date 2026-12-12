@@ -81,7 +81,7 @@ bindings = [
   {
     "key": "ctrl+shift+alt+g p",
     "command": "luogu.problemList"
-  },
+  }
 ]
 
 with open(path, "w", encoding="utf-8") as f:
