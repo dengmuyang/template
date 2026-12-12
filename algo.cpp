@@ -96,6 +96,5 @@ namespace algo{
             return cmp(left,right)?right:left;
         }
     };
-    
 }
 using namespace algo;
